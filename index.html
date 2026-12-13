@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nexa Travel · Journeys without limits</title>
+<meta name="description" content="Nexa Travel arranges flights, stays, transfers, logistics and tailor-made packages for business and leisure travellers, to anywhere in the world.">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="hd" id="hd">
+  <a class="brand" href="#/" aria-label="Nexa Travel home"><span class="mark" data-logo></span><span class="wm"><b>NEXA</b><i>TRAVEL</i></span></a>
+  <div class="hd-r">
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="plan" href="#/plan"><span>Plan your trip</span><i class="arw"></i></a>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-hidden="true" data-lenis-prevent>
+  <div class="menu-bg"></div>
+  <button class="menu-x" id="menuX" aria-label="Close menu"></button>
+  <ul class="menu-l">
+    <li><a href="#/about"><small>01</small>About</a></li>
+    <li><a href="#/services"><small>02</small>Services</a></li>
+    <li><a href="#/packages"><small>03</small>Travel Packages</a></li>
+    <li><a href="#/careers"><small>04</small>Careers</a></li>
+    <li><a href="#/insights"><small>05</small>News &amp; Travel Insights</a></li>
+    <li><a href="#/plan"><small>06</small>Plan Your Trip</a></li>
+  </ul>
+  <div class="menu-f"><span data-cfg="email"></span><span class="soc" data-soc></span></div>
+</nav>
+
+<main id="app"></main>
+
+<footer class="ft" id="ft">
+  <div class="ft-bg"></div>
+  <div class="ft-in">
+    <div class="ft-top">
+      <div>
+        <p class="ft-k">Get in touch</p>
+        <p class="soc" data-soc></p>
+        <p class="ft-big"><a data-cfg="email" data-href="mailto"></a></p>
+        <p class="ft-big">Telephone | <a data-cfg="phone" data-href="tel"></a></p>
+      </div>
+      <form class="news" id="newsForm">
+        <p class="ft-k">Travel notes, once a month</p>
+        <div class="news-i"><input type="email" required placeholder="Enter your email" aria-label="Email"><button aria-label="Subscribe"><i class="arw"></i></button></div>
+        <label class="chk"><input type="checkbox" required> I agree with the <a href="#/plan">Privacy Policy</a>.</label>
+        <p class="news-ok" hidden>Thank you, you are on the list.</p>
+      </form>
+    </div>
+    <div class="ft-bot">
+      <a class="brand light" href="#/"><span class="mark" data-logo></span><span class="wm"><b>NEXA</b><i>TRAVEL</i></span></a>
+      <nav><a href="#/about">About</a><a href="#/services">Services</a><a href="#/packages">Packages</a><a href="#/careers">Careers</a><a href="#/insights">Insights</a><a href="#/plan">Plan your trip</a></nav>
+      <span>© <span id="yr"></span> Nexa Travel</span>
+    </div>
+  </div>
+</footer>
+
+<div class="wipe" id="wipe"></div>
+<div class="cur" id="cur"><i></i><b></b></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/pages.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
